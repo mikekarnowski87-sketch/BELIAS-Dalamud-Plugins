@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "Author": "BELIAS SIGNATURE",
+    "Name": "ANIMORPH SIGNATURE",
+    "InternalName": "Animorph",
+    "AssemblyVersion": "0.2.0.1",
+    "Description": "Experimental V0.2 R1 development build. Native rendering is not yet validated in-game. Open the normal Character window (C) outside GPose and start the opt-in preview. The model still uses the native window; independent camera and 3D bone editing are not implemented. Brio IPC V3 is needed only for live GPose pose application. Use at your own risk; stop if the preview fails.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "posing",
+      "animation",
+      "3d-editor",
+      "cpose",
+      "idle",
+      "gpose",
+      "penumbra",
+      "hrothgar"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "EXPERIMENTAL TEST BUILD - native character render preview.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mikekarnowski87-sketch/BELIAS-Dalamud-Plugins/main/releases/Animorph/0.2.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mikekarnowski87-sketch/BELIAS-Dalamud-Plugins/main/releases/Animorph/0.2.0.1/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "First experimental online build. Compiler hotfix, manifest tags, and read-only native CharaView preview. Automated checks passed; in-game test pending.",
+    "RepoUrl": "https://github.com/mikekarnowski87-sketch/BELIAS-Dalamud-Plugins"
+  }
+]

@@ -12,7 +12,7 @@ Add this URL in Dalamud: /xlsettings → Experimental → Custom Plugin Reposito
 
 ## Status
 
-Initial setup. The feed is intentionally empty until a compiled package has passed testing and the owner explicitly approves its publication. No working plugin download is advertised yet.
+ANIMORPH SIGNATURE V0.2.0.1 is available as an explicitly experimental development test build. Compilation, 15 C# tests, seven package-tool tests and package integrity checks passed. In-game rendering and the Dalamud installation path still require validation. This is not a stable release.
 
 ## Release policy
 
@@ -22,9 +22,9 @@ Initial setup. The feed is intentionally empty until a compiled package has pass
 - Include the generated manifest and plugin DLL at the root of the ZIP.
 - Maintain version-specific download URLs and keep previous approved packages unchanged.
 - Verify build, tests, and in-game behavior separately. The repository checks verify package structure, hash and manifest consistency; they are not a runtime test or a code signature.
-- Prepare releases on a separate branch, run validation, obtain owner approval, then update main. No auto-publication.
+- Prepare and verify builds privately; publish only with owner approval. Experimental test builds are labeled explicitly. No auto-publication.
 - ANIMORPH's stable internal name is `Animorph`. Preserve it across updates.
-- The next development build V0.2.0.1 is experimental and is not approved for distribution.
+- V0.2.0.1 is an experimental online test build; stable release remains gated on in-game validation.
 - A private source repository/CI build environment is still needed for automated compilation. This repository does not build the plugin.
 
 Custom repository reference: https://dalamud.dev/plugin-publishing/custom-repositories/
