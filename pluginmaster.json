@@ -3,8 +3,8 @@
     "Author": "BELIAS SIGNATURE",
     "Name": "ANIMORPH SIGNATURE",
     "InternalName": "Animorph",
-    "AssemblyVersion": "0.2.0.1",
-    "Description": "Experimental V0.2 R1 development build. Native rendering is not yet validated in-game. Open the normal Character window (C) outside GPose and start the opt-in preview. The model still uses the native window; independent camera and 3D bone editing are not implemented. Brio IPC V3 is needed only for live GPose pose application. Use at your own risk; stop if the preview fails.",
+    "AssemblyVersion": "0.2.0.2",
+    "Description": "Experimental V0.2 R2A test build. Open the normal Character window (C), outside GPose, and start the native preview. Camera control is opt-in: left drag rotates, right drag pans, wheel zooms, reset restores the camera. The camera is shared with the normal Character window; independent actor and direct 3D bone editing are not implemented. R1 embedded rendering and live native rotation were verified by the owner; R2A native camera controls have not yet been validated in-game. Brio IPC V3 is needed only for live GPose pose application. Stop if anything behaves abnormally.",
     "ApplicableVersion": "any",
     "Tags": [
       "posing",
@@ -21,13 +21,13 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "EXPERIMENTAL TEST BUILD - native character render preview.",
+    "Punchline": "EXPERIMENTAL R2A - native character preview camera controls.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mikekarnowski87-sketch/BELIAS-Dalamud-Plugins/main/releases/Animorph/0.2.0.1/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mikekarnowski87-sketch/BELIAS-Dalamud-Plugins/main/releases/Animorph/0.2.0.1/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mikekarnowski87-sketch/BELIAS-Dalamud-Plugins/main/releases/Animorph/0.2.0.2/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mikekarnowski87-sketch/BELIAS-Dalamud-Plugins/main/releases/Animorph/0.2.0.2/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "First experimental online build. Compiler hotfix, manifest tags, and read-only native CharaView preview. Automated checks passed; in-game test pending.",
+    "Changelog": "R2A: optional mouse camera control directly over the viewport, adjustable sensitivity, camera reset, centered scalable preview and guarded native source identity. 24/24 C# regression tests and 7/7 package-tool tests passed; zero compiler warnings/errors. In-game camera validation pending. R1 remains archived.",
     "RepoUrl": "https://github.com/mikekarnowski87-sketch/BELIAS-Dalamud-Plugins"
   }
 ]
